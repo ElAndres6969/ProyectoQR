@@ -1,0 +1,22 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Backend for Proyecto Intermodular",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "backup": "node backup-cli.js create",
+    "list-backups": "node backup-cli.js list",
+    "restore": "node backup-cli.js restore"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.4",
+    "express-rate-limit": "^7.0.0",
+    "helmet": "^7.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.6.0"
+  }
+}
